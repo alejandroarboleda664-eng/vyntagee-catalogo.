@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "title": "UNDER SECRET",
+      "category": "Moda y retail",
+      "desc": "Contenido promocional para marca de moda.",
+      "image": "",
+      "placeholder": true
+    },
+    {
+      "title": "Gastronomía",
+      "category": "Gastronomía",
+      "desc": "Contenido audiovisual para restaurantes y experiencias gastronómicas.",
+      "image": "",
+      "placeholder": true
+    },
+    {
+      "title": "Producto y motor",
+      "category": "Productos / automotriz",
+      "desc": "Piezas visuales de producto y contenido promocional.",
+      "image": "",
+      "placeholder": true
+    },
+    {
+      "title": "Eventos",
+      "category": "Eventos",
+      "desc": "Cobertura y piezas promocionales para experiencias y celebraciones.",
+      "image": "",
+      "placeholder": true
+    },
+    {
+      "title": "Marca personal",
+      "category": "Marca personal",
+      "desc": "Contenido de presentación y comunicación para personas y profesionales.",
+      "image": "",
+      "placeholder": true
+    },
+    {
+      "title": "Deporte",
+      "category": "Deporte",
+      "desc": "Contenido visual para actividad física, comunidad y experiencias deportivas.",
+      "image": "",
+      "placeholder": true
+    }
+  ]
+}

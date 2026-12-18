@@ -1,0 +1,177 @@
+{
+  "items": [
+    {
+      "category": "video",
+      "title": "Producción de video",
+      "desc": "Piezas audiovisuales pensadas para presentar, promocionar y elevar la percepción de tu marca.",
+      "items": [
+        {
+          "name": "Video comercial básico",
+          "price": 350000,
+          "detail": "Grabación hasta 1 hora · edición profesional · música y corrección de color · duración hasta 45 segundos."
+        },
+        {
+          "name": "Video publicitario profesional",
+          "price": 650000,
+          "detail": "Concepto creativo · grabación hasta 2 horas · edición cinematográfica · textos y efectos · duración hasta 60 segundos."
+        },
+        {
+          "name": "Video institucional o de marca",
+          "price": 1200000,
+          "detail": "Planeación y guion · grabación hasta 4 horas · entrevistas o presentación · edición profesional · duración hasta 2 minutos."
+        }
+      ]
+    },
+    {
+      "category": "reels",
+      "title": "Reels y contenido para redes",
+      "desc": "Contenido vertical para captar atención y mantener tu marca presente en redes sociales.",
+      "items": [
+        {
+          "name": "1 reel",
+          "price": 180000,
+          "detail": "Producción y edición de una pieza vertical."
+        },
+        {
+          "name": "Paquete de 3 reels",
+          "price": 480000,
+          "detail": "Grabación en una misma jornada · edición · música · subtítulos · formato vertical."
+        },
+        {
+          "name": "Paquete de 5 reels",
+          "price": 750000,
+          "detail": "Grabación en una misma jornada · edición · música · subtítulos · formato vertical."
+        },
+        {
+          "name": "Paquete de 8 reels",
+          "price": 1100000,
+          "detail": "Grabación en una misma jornada · edición · música · subtítulos · formato vertical."
+        }
+      ]
+    },
+    {
+      "category": "photo",
+      "title": "Fotografía profesional",
+      "desc": "Imágenes cuidadas para mostrar productos, espacios, experiencias y personas.",
+      "items": [
+        {
+          "name": "Sesión fotográfica básica",
+          "price": 200000,
+          "detail": "Sesión y selección de fotografías editadas."
+        },
+        {
+          "name": "Sesión comercial",
+          "price": 350000,
+          "detail": "Fotografía orientada a comunicación de marca y promoción."
+        },
+        {
+          "name": "Fotografía de 10 productos",
+          "price": 250000,
+          "detail": "10 fotografías de producto editadas."
+        },
+        {
+          "name": "Fotografía de 20 productos",
+          "price": 400000,
+          "detail": "20 fotografías de producto editadas."
+        },
+        {
+          "name": "Fotografía gastronómica",
+          "price": 250000,
+          "from": true,
+          "detail": "Producción visual de alimentos y bebidas."
+        }
+      ]
+    },
+    {
+      "category": "events",
+      "title": "Cobertura de eventos",
+      "desc": "Registramos los momentos clave de tu evento con una mirada audiovisual dinámica.",
+      "items": [
+        {
+          "name": "Cobertura de 2 horas",
+          "price": 350000,
+          "detail": "Registro audiovisual durante 2 horas."
+        },
+        {
+          "name": "Cobertura de 4 horas",
+          "price": 600000,
+          "detail": "Registro audiovisual durante 4 horas."
+        },
+        {
+          "name": "Cobertura de 6 horas",
+          "price": 850000,
+          "detail": "Registro audiovisual durante 6 horas."
+        },
+        {
+          "name": "Aftermovie del evento",
+          "price": 300000,
+          "from": true,
+          "detail": "Video resumen del evento. Valor adicional a la cobertura."
+        }
+      ]
+    },
+    {
+      "category": "marketing",
+      "title": "Marketing digital",
+      "desc": "Planeación y producción de contenido para comunicar de forma consistente.",
+      "monthly": true,
+      "items": [
+        {
+          "name": "Plan Starter",
+          "price": 450000,
+          "detail": "Mensual · 8 piezas gráficas · 4 historias · planeación mensual básica · copies."
+        },
+        {
+          "name": "Plan Growth",
+          "price": 750000,
+          "detail": "Mensual · 8 piezas gráficas · 4 reels · 12 historias · calendario de contenido · estrategia mensual."
+        },
+        {
+          "name": "Plan Premium",
+          "price": 1200000,
+          "detail": "Mensual · 12 piezas gráficas · 8 reels · 20 historias · planeación estratégica · programación de publicaciones · informe mensual."
+        }
+      ]
+    },
+    {
+      "category": "design",
+      "title": "Diseño gráfico",
+      "desc": "Piezas visuales coherentes con la identidad y los objetivos de tu negocio.",
+      "items": [
+        {
+          "name": "Flyer publicitario",
+          "price": 40000,
+          "detail": "Una pieza gráfica digital."
+        },
+        {
+          "name": "Historia para Instagram",
+          "price": 25000,
+          "detail": "Una historia en formato vertical."
+        },
+        {
+          "name": "Carrusel hasta 5 páginas",
+          "price": 90000,
+          "detail": "Diseño de carrusel para redes sociales."
+        },
+        {
+          "name": "Menú digital",
+          "price": 150000,
+          "from": true,
+          "detail": "Diseño de menú digital."
+        },
+        {
+          "name": "Catálogo comercial",
+          "price": 200000,
+          "from": true,
+          "detail": "Diseño de catálogo de productos o servicios."
+        },
+        {
+          "name": "Identidad visual básica",
+          "price": 350000,
+          "from": true,
+          "detail": "Desarrollo inicial de identidad visual."
+        }
+      ]
+    }
+  ]
+}

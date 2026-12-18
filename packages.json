@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "name": "VYNTAGEE ESSENTIAL",
+      "price": 550000,
+      "desc": "Para negocios que quieren comenzar a mejorar su imagen.",
+      "items": [
+        "2 reels",
+        "5 fotografías editadas",
+        "3 diseños para redes"
+      ]
+    },
+    {
+      "name": "VYNTAGEE BUSINESS",
+      "price": 950000,
+      "desc": "Para marcas que buscan proyectar una imagen profesional.",
+      "featured": true,
+      "items": [
+        "4 reels",
+        "10 fotografías",
+        "5 diseños gráficos",
+        "Planeación de contenido"
+      ]
+    },
+    {
+      "name": "VYNTAGEE ELITE",
+      "price": 1500000,
+      "desc": "Una producción más completa para marcas que quieren destacar.",
+      "items": [
+        "6 reels",
+        "15 fotografías",
+        "8 diseños gráficos",
+        "1 video comercial",
+        "Dirección creativa"
+      ]
+    }
+  ]
+}
